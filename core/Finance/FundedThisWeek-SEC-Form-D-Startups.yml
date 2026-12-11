@@ -1,0 +1,35 @@
+---
+title: FundedThisWeek SEC Form D Operating Startup Raises
+homepage: https://fundedthisweek.com/data/
+category: Finance
+description: Daily verified dataset of U.S. operating-company startup fundraises parsed from official U.S. SEC EDGAR Form D and Form D/A XML notices. Strips ~85% pooled investment fund, hedge fund, and real-estate SPV noise, verifies live company domains, computes prior-round Form D/A capital deltas, and detects public ATS hiring boards (Ashby, Greenhouse, Lever, Workable, SmartRecruiters). Strictly zero personal executive PII. Updated daily at 6:00 AM ET and licensed CC BY 4.0.
+version: 1.0.0
+keywords: sec edgar, form d, startups, venture capital, private placements, funding rounds, startup hiring, finance, open data.
+image:
+temporal: 2026-present
+spatial: US
+access_level: public
+copyrights:
+accrual_periodicity: daily
+specification: https://fundedthisweek.com/openapi.json
+data_quality: true
+data_dictionary: https://fundedthisweek.com/data/
+language: en
+license: CC-BY-4.0
+publisher:
+  - name: FundedThisWeek
+    web: https://fundedthisweek.com
+organization:
+  - name: FundedThisWeek
+    web: https://fundedthisweek.com
+issued_time: 2026.12
+sources:
+  - name: Clay-Ready Operating Raises CSV
+    access_url: https://fundedthisweek.com/data/clay-ready-operating-raises.csv
+  - name: Weekly Verified Raises JSON
+    access_url: https://fundedthisweek.com/data/newly-funded-this-week.json
+  - name: Daily Time-Series Metrics JSON
+    access_url: https://fundedthisweek.com/data/daily-metrics.json
+  - name: GitHub Open-Data Mirror
+    access_url: https://github.com/DPWonder/fundedthisweek-open-data
+---
